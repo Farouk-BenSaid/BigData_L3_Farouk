@@ -1,0 +1,3 @@
+Original CSV files (6 months, all rows): 611.1 MB
+Parquet (cleaned data, partitioned):     133.0 MB
+Parquet is 4.6 times smaller (78% saved)

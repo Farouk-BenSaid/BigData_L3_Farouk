@@ -1,0 +1,3 @@
+rider_type,rides,avg_duration_min,median_duration_min,weekend_pct,electric_pct
+member,2015577,12.0,8.6,23.6,70.0
+casual,1098523,17.9,10.9,37.2,75.9
