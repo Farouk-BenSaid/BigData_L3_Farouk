@@ -1,6 +1,6 @@
 # Big Data L3 GLSI: Divvy Bike Sharing (Chicago)
 
-**Author:** [Your full name], worked alone (collection, Spark processing, storage, analysis, slides, video).
+**Author:** Farouk Bensaid, worked alone (collection, Spark processing, storage, analysis, slides, video).
 
 ## Question
 
